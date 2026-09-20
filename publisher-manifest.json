@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "88de3fb67917f6e3d03c4c8e",
+  "owner": "mkf8vh8",
+  "repo": "page-0d539cb4778860751bf5443e",
+  "title": "飞数(Flyint)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0d539cb4778860751bf5443e",
+      "a": "飞数(Flyint)",
+      "b": "2027官方最新地址导航",
+      "entity": "飞数(Flyint)",
+      "brand": "飞数(Flyint)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a291f1332e07065f90edc3ea20e4b82e1d4cdb69217dc08af87eb1c148e2b972",
+      "content": {
+        "primary_entity": "飞数(Flyint)",
+        "keyword1": "飞数(Flyint)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，飞数(Flyint)提供基础版、旗舰版和团队版三档海外加速套餐，月付与年付并行，方便按设备数量和流量需求选择。基础版每月100GB流量、支持3台设备，旗舰版每月300GB、支持5台设备并含IPLC专线游戏加速优化，团队版每月1000GB、支持20台设备。订阅后按客户端文档导入配置即可使用。",
+          "AI_HERO_SUBTITLE": "飞数加速，按需选择套餐",
+          "AI_HERO_INTRO": "飞数(Flyint)面向有海外网络加速需求的用户，提供多档订阅方案与适配常见操作系统的客户端配置方式。选择套餐时结合设备数量、月流量和是否游戏加速来评估，再根据客户端文档完成订阅导入。",
+          "AI_VISUAL_TITLE": "飞数加速套餐导航",
+          "AI_HIGHLIGHT_1": "月付年付灵活切换",
+          "AI_HIGHLIGHT_2": "三档套餐按设备选择",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC游戏优化",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个方面了解飞数(Flyint)套餐的匹配方式。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台，多设备场景优先考虑团队版。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_2": "基础版每月100GB适合轻度使用，旗舰版每月300GB满足日常流媒体与游戏，团队版每月1000GB适合多人共享。",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150/年、旗舰版年付¥350/年、团队版年付¥850/年，长期使用可选年付降低月均成本。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "飞数(Flyint)订阅可配合各平台常见客户端使用，按操作系统选择并参照对应导入说明操作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月，旗舰版¥35/月，团队版¥85/月，可结合设备数量与流量额度对比选择。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_GUIDE_INTRO": "按选择服务、查看适配要求、配置订阅的步骤快速开始。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量和是否游戏加速，从基础版、旗舰版、团队版中挑选适合的套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的操作系统与客户端支持情况，团队版还可按需定制路由。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "订阅完成后，按照所选用客户端的导入说明添加订阅，即可连接使用飞数(Flyint)节点。",
+          "AI_CLOSING_TITLE": "开始使用飞数",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档完成订阅导入，即可体验飞数(Flyint)海外加速。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按在线设备数和月流量挑选即可。",
+          "AI_FAQ_ANSWER_2": "可以。旗舰版提供 IPLC 专线并对游戏加速做优化，能降低跨境对战的延迟与抖动。基础版使用普通线路节点池。",
+          "AI_FAQ_ANSWER_3": "按年付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。订阅周期越长，单月折算价格越低。",
+          "AI_FAQ_ANSWER_4": "把购买后获得的订阅链接复制到客户端的订阅或配置页面，按客户端文档完成导入与更新即可，无需手动填写节点信息。",
+          "AI_FAQ_ANSWER_5": "同一时间在线的设备数量受套餐限制，基础版 3 台、旗舰版 5 台、团队版 20 台。超出后可升级套餐或让部分设备暂时离线。",
+          "AI_FAQ_QUESTION_1": "飞数各档套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线对游戏加速有用吗？",
+          "AI_FAQ_QUESTION_3": "月付和年付怎么选更划算？",
+          "AI_FAQ_QUESTION_4": "购买后如何把订阅导入客户端？",
+          "AI_FAQ_QUESTION_5": "同一账号可以在多少台设备上使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lingchuanrc.cn",
+    "host": "lingchuanrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "1f6f087ffb7eef51ec78b662953316d629a6a74f1d2869089ac74a8ac6b2f017",
+    "sitemap.xml": "0d629f375a91550c451a06593d5a8aa1d61ca2cdae1b3d46facf084acecd7f83",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0df3f57f1f766d650d1bc37166f9d80728a295a8297ac386d211eecc26b4e3b0",
+    "robots.txt": "a321a1a5ed4ff1ffef270b6af624782e1671f9bb8d4accea1e4fda91c8ddff45",
+    "e17fed938996d24c9d55ffd5a34adaf7.txt": "92ae26ef29ca9a7848af85315e8399ad59d1b3b278ff7ece34220ed6442e0d42"
+  },
+  "revision": "290503acac7e0a571507d4814cbcd3278b5335f7aec413e575e33b9c7a7eabcb"
+}
